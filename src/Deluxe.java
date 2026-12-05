@@ -1,5 +1,4 @@
 public class Deluxe extends Cinema {
-    private boolean isWorking = false;
 
     public Deluxe(String name) {
         super(name);
@@ -12,17 +11,7 @@ public class Deluxe extends Cinema {
     }
 
     @Override
-    public void startWorking() {
-        super.startWorking();
-        isWorking = true;
-    }
-
-    @Override
-    public void endWorking() {
-        if (isWorking) {
-            System.out.println("Дякую за відвідування, заклад закривається");
-        }
-
-        isWorking = false;
+    public void onEndWorking() {
+        System.out.println("Дякую за відвідування, заклад закривається");
     }
 }

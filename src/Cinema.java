@@ -1,5 +1,6 @@
-public class Cinema {
+public abstract class Cinema {
     private final String name;
+    private boolean isWorking;
 
     public Cinema(String name) {
         this.name = name;
@@ -7,7 +8,10 @@ public class Cinema {
     }
 
     public void startWorking() {
-        System.out.println(this.name + " почав показ фільмів");
+        if(!isWorking) {
+            isWorking = true;
+            System.out.println(this.name + " почав показ фільмів");
+        }
     }
 
     public void showBenefits() {
@@ -15,6 +19,15 @@ public class Cinema {
     }
 
     public void endWorking() {
+        if (!isWorking) {
+            return;
+        }
+
+        isWorking = false;
+        onEndWorking();
+    }
+
+    protected void onEndWorking() {
 
     }
 }

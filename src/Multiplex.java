@@ -5,7 +5,7 @@ public class Multiplex extends Cinema {
     }
 
     @Override
-    public void endWorking() {
+    public void onEndWorking() {
         System.out.println("Сподіваюсь в наступний раз ви придбаєте більше попкону");
     }
 }

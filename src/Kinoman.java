@@ -8,7 +8,7 @@ public class Kinoman extends Cinema {
     }
 
     @Override
-    public void endWorking() {
+    public void onEndWorking() {
         System.out.println("Сьогодні було показано " + sessionsCount + " сеансів, всім дякую.");
     }
 }

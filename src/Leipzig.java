@@ -5,7 +5,7 @@ public class Leipzig extends Cinema {
     }
 
     @Override
-    public void endWorking() {
+    public void onEndWorking() {
         System.out.println("Бай бай");
     }
 }

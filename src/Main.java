@@ -1,30 +1,14 @@
 public class Main {
     public static void main(String[] args) {
-        Deluxe deluxe = new Deluxe("Делюкс");
-        Kinoman kinoman = new Kinoman("Кіноман", 5);
-        Leipzig leipzig = new Leipzig("Лейпціг");
-        Multiplex multiplex = new Multiplex("Мультіплекс");
+        CinemaManager cinemaManager = new CinemaManager();
+        cinemaManager.addCinema(new Deluxe("Делюкс"));
+        cinemaManager.addCinema(new Kinoman("Кіноман", 5));
+        cinemaManager.addCinema(new Leipzig("Лейпціг"));
+        cinemaManager.addCinema(new Multiplex("Мультіплекс"));
+        cinemaManager.addCinema(new IMAX("АйМакс"));
 
-        deluxe.startWorking();
-        deluxe.showBenefits();
-        deluxe.endWorking();
-
-        System.out.println();
-
-        kinoman.startWorking();
-        kinoman.showBenefits();
-        kinoman.endWorking();
-
-        System.out.println();
-
-        leipzig.startWorking();
-        leipzig.showBenefits();
-        leipzig.endWorking();
-
-        System.out.println();
-
-        multiplex.startWorking();
-        multiplex.showBenefits();
-        multiplex.endWorking();
+        cinemaManager.startAll();
+        cinemaManager.showAllBenefits();
+        cinemaManager.endAll();
     }
 }
